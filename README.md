@@ -1,6 +1,6 @@
 # Common infrastructure
 
-Terraform for the Common landing zones in US Gov Virginia (`usva`) and US Gov Arizona (`usaz`).
+Terraform for the Common landing zones in  (`usva`) and (`usaz`).
 
 `landingzone/` deploys the network resource group, spoke VNet, subnets, firewall routes, hub connection, flow logs, and private storage and Key Vault. `app/` deploys the application resource group, private Key Vault, encrypted Log Analytics cluster and workspace, and backup vault, and sends the landing-zone and app diagnostics to that Log Analytics workspace. In DEV, the Virginia run also creates the `ws-common-dev` workspace in `apim-app-o-usva-dev`.
 
