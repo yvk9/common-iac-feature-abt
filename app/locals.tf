@@ -1,7 +1,7 @@
 locals {
   regions_map = {
-    "usgovarizona"  = "usaz"
-    "usgovvirginia" = "usva"
+    "central" = "central"
+    "east"    = "east"
   }
 }
 

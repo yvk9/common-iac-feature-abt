@@ -54,10 +54,10 @@ parameters:
     - all
   - name: region
     displayName: "Region to be deployed"
-    default: usaz
+    default: central
     values:
-      - usva
-      - usaz
+      - east
+      - central
   - name: environment
     displayName: "Environment to be deployed"
     default: dev

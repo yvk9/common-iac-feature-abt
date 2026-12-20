@@ -4,19 +4,19 @@ application            = ""
 environment            = ""
 env_abv                = ""
 application_service_id = ""
-location               = ""
+location               = "XXXXX"
 
 # Provider information
-subscription_id = "" # sub-app-c-dev
+subscription_id = ""
 
 connectivity = {
   subscription_id     = ""
   resource_group_name = ""
   hubs = {
-    usva = {
+    east = {
       name = ""
     }
-    usaz = {
+    central = {
       name = ""
     }
   }
@@ -104,6 +104,3 @@ networking = {
   virtual_network_name = ""
   resource_group_name  = ""
 }
-
-# API Management
-api_management_id = ""

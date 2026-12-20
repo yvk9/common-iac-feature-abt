@@ -53,8 +53,8 @@ variable "location" {
   type        = string
 
   validation {
-    condition     = contains(["usgovvirginia", "usgovarizona"], var.location)
-    error_message = "location must be usgovvirginia or usgovarizona."
+    condition     = contains(["east", "central"], var.location)
+    error_message = "location must be east or central."
   }
 }
 
